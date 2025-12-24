@@ -1,0 +1,124 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: transparent;
+    font-family: Arial, sans-serif;
+}
+
+#container {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    padding: 30px;
+    background: rgba(20, 20, 20, 0.95);
+    border: 3px solid #444;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+}
+
+#lock-display {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(180deg, #2a2a2a 0%, #1a1a1a 100%);
+    border: 2px solid #555;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    padding: 20px 10px;
+    box-sizing: border-box;
+}
+
+.pin-container {
+    width: 60px;
+    height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.pin-chamber {
+    width: 40px;
+    height: 100%;
+    background: rgba(50, 50, 50, 0.5);
+    border: 2px solid #666;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.pin {
+    width: 30px;
+    height: 60px;
+    background: linear-gradient(180deg, #c0c0c0 0%, #808080 100%);
+    border: 2px solid #555;
+    border-radius: 4px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: bottom 0.05s linear;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.pin.set {
+    background: linear-gradient(180deg, #4CAF50 0%, #2e7d32 100%);
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+}
+
+.pin.active {
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.8);
+}
+
+.pin-number {
+    position: absolute;
+    bottom: -25px;
+    color: #888;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.sweet-spot {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 215, 0, 0.3);
+    position: absolute;
+    left: 0;
+    border: 1px dashed rgba(255, 215, 0, 0.5);
+}
+
+#instructions {
+    margin-top: 20px;
+    text-align: center;
+    color: #ccc;
+    font-size: 14px;
+}
+
+#current-pin {
+    color: #FFD700;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#attempts {
+    margin-top: 10px;
+    color: #ff6b6b;
+    font-weight: bold;
+}
+
+.key-hint {
+    display: inline-block;
+    background: #333;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #555;
+    margin: 0 5px;
+    font-family: monospace;
+}
